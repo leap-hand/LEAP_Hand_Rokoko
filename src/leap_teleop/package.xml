@@ -1,0 +1,29 @@
+<?xml version="1.0"?>
+<package format="3">
+  <name>leap_teleop</name>
+  <version>0.1.0</version>
+  <description>Rokoko input, LEAP hand retargeting, simulation and physical control nodes and launch files.</description>
+  <maintainer email="maintainers@example.invalid">leap-retargeting maintainers</maintainer>
+  <license>MIT</license>
+
+  <buildtool_depend>ament_cmake</buildtool_depend>
+
+  <exec_depend>rclpy</exec_depend>
+  <exec_depend>ament_index_python</exec_depend>
+  <exec_depend>python3-yaml</exec_depend>
+  <exec_depend>std_msgs</exec_depend>
+  <exec_depend>geometry_msgs</exec_depend>
+  <exec_depend>sensor_msgs</exec_depend>
+  <exec_depend>diagnostic_msgs</exec_depend>
+  <exec_depend>std_srvs</exec_depend>
+  <exec_depend>launch</exec_depend>
+  <exec_depend>launch_ros</exec_depend>
+  <exec_depend>ros2launch</exec_depend>
+  <exec_depend>rkk_hand_msgs</exec_depend>
+  <exec_depend>rkk_hand_bridge</exec_depend>
+  <exec_depend>leap_hand</exec_depend>
+
+  <export>
+    <build_type>ament_cmake</build_type>
+  </export>
+</package>

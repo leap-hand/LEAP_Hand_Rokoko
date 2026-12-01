@@ -1,0 +1,5 @@
+rate_hz: 30.0
+max_velocity: 1.5  # rad/s per joint, matching the physical command limit
+viewer_sync_hz: 60.0
+stale_timeout_s: 0.15
+ramp_duration_s: 1.0

@@ -1,0 +1,44 @@
+{
+  "repository": "https://github.com/Rokoko/rokoko-ros2-bridge",
+  "revision": "66064c36f11bb2cc9714f2d9befa724d781ca442",
+  "source_directory": "ros2_ws/src/rkk_hand_msgs",
+  "license": "Apache-2.0",
+  "copied_on": "2026-09-26",
+  "local_changes": [
+    "Runtime ROS package copied without upstream tests, documentation, or repository scaffolding.",
+    "Removed test dependencies and packaging metadata; installed source provenance and upstream license alongside the ROS package.",
+    "Marked the modified build and packaging files with local-change notices."
+  ],
+  "files": [
+    {
+      "path": "CMakeLists.txt",
+      "upstream_sha256": "56a3b220f576faf8e157528eb09b6480f36106bcab76c33bb7ecd7f8cbf88edf",
+      "local_sha256": "6f8c63fdf65ffe8e48ac716e841f697fc4e43ac3a3cbaf2f91c74d2573745a98",
+      "modified": true
+    },
+    {
+      "path": "LICENSE",
+      "upstream_sha256": "2aa1443dae3f73caffabb46eb76742a5c16c59ddbb9d6faa4bf1e772c99d1e2c",
+      "local_sha256": "2aa1443dae3f73caffabb46eb76742a5c16c59ddbb9d6faa4bf1e772c99d1e2c",
+      "modified": false
+    },
+    {
+      "path": "msg/HandDescription.msg",
+      "upstream_sha256": "65ccc1acef4e86f6aa84b7692dbc82743cf793ceed4a651521d1d1737aa46d6c",
+      "local_sha256": "65ccc1acef4e86f6aa84b7692dbc82743cf793ceed4a651521d1d1737aa46d6c",
+      "modified": false
+    },
+    {
+      "path": "msg/HandJoints.msg",
+      "upstream_sha256": "1ec65e0fbdf1d39a2024391fa16a4c14d0c9955829fd5b2d06d9c9ae7ddaf914",
+      "local_sha256": "1ec65e0fbdf1d39a2024391fa16a4c14d0c9955829fd5b2d06d9c9ae7ddaf914",
+      "modified": false
+    },
+    {
+      "path": "package.xml",
+      "upstream_sha256": "0f47ccd9e92e7cce2f6e0068abf71ff3028a9ca11912cc93be980722dcd74fbe",
+      "local_sha256": "320955e99b93159a75567cd98231b9c4ca50bdf232bf6b691339cd4f48f61384",
+      "modified": true
+    }
+  ]
+}

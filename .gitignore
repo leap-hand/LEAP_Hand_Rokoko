@@ -1,0 +1,37 @@
+# Local environments and generated build products.
+.venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.ruff_cache/
+/build/
+/install/
+/log/
+/dist/
+
+# Generated robot assets are reproduced from the package's pinned manifest.
+/src/leap_teleop/assets/generated/
+
+# Workstation state and private configuration.
+.local/
+.cache/
+.env
+.env.*
+*.local.yaml
+config.json
+credentials/
+*activation*.json
+*tokens*.json
+persisted-settings*.json
+persisted_settings*.json
+recordings/
+outputs/
+
+# The licensed Rokoko SDK is installed separately, never committed here.
+.sdk/
+vendor/
+*.so
+*.dylib
+*.dll
+*.node
+node_modules/

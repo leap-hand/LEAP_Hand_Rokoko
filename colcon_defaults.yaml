@@ -1,0 +1,11 @@
+# ROS Jazzy's generated interfaces must use its system Python 3.12, even when
+# the calling shell has Conda on PATH. LEAP nodes use their venv Python instead.
+build:
+  base-paths: [src]
+  symlink-install: true
+  cmake-args:
+    - -DPython3_EXECUTABLE=/usr/bin/python3
+list:
+  base-paths: [src]
+graph:
+  base-paths: [src]

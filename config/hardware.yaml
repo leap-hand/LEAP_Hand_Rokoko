@@ -1,0 +1,7 @@
+# Set the verified LEAP adapter port for each selected side using a stable
+# /dev/serial/by-id/ path.
+hands:
+  left:
+    port: null
+  right:
+    port: null

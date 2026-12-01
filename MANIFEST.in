@@ -1,0 +1,23 @@
+include pyproject.toml MANIFEST.in README.md LICENSE requirements.txt
+exclude colcon_defaults.yaml ros2.repos
+prune src/leap_teleop
+prune src/leap_hand
+prune src/rkk_hand_msgs
+prune src/rkk_hand_bridge
+prune src/rkk_hand_bringup
+prune scripts
+prune docs
+prune tests
+prune tools
+prune .github
+prune .git
+prune .local
+prune .venv
+prune .pytest_cache
+prune .ruff_cache
+prune .mypy_cache
+prune build
+prune install
+prune log
+prune dist
+global-exclude __pycache__ *.py[cod]

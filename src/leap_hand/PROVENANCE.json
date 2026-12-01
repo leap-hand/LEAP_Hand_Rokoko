@@ -1,0 +1,94 @@
+{
+  "repository": "https://github.com/leap-hand/LEAP_Hand_API",
+  "revision": "b0d00c881d0119077b2cab771a6de44f5aaec904",
+  "source_directory": "ros2_module",
+  "license": "CC-BY-NC-4.0",
+  "copied_on": "2026-09-26",
+  "local_changes": [
+    "Copied the LEAP v1 ROS driver, DynamixelClient, utilities and service interfaces. The release starts the driver through leap_teleop/real.launch.py and omits the upstream launcher and example publisher.",
+    "Adapted ROSIDL and package dependencies for ROS 2 Jazzy, Python 3.12 and locked NumPy/Dynamixel SDK dependencies. Install licenses, provenance and node-owned configuration.",
+    "Require an explicit serial port and configure motors with torque off. Operator control is enabled by default. A fresh operator permit starts tracking from measured positions. Legacy direct-node homing remains available when operator_control is explicitly false.",
+    "Retain upstream motor IDs 0-15, operating mode, control registers, coordinate conversions and feedback units. Motor-current effort is not calibrated torque.",
+    "Validate 16 finite joint positions and source timestamps. In operator control, require one stamped retargeter in motor order. Bound velocity and each command step at the configured 30 Hz control rate. Disable on expired commands or controller heartbeats.",
+    "Use expiring operator permits with per-hand ROS topics, monotonic sequences and per-start tokens. Revoke stopped tokens and require an explicit new operator enable after a stop. Disabled drivers reject invalid permits without repeating serial torque-off operations.",
+    "Use Protocol 2 Sync Read for feedback and sync write plus per-motor readback for torque changes. Validate every motor status and payload length. Propagate I/O failures, bound torque retries and disconnect on shutdown.",
+    "Reject regressing stamped commands and preserve shutdown torque-off behavior.",
+    "Use BiDex MANUS_LEAP_example.py gain defaults P=600, I=0, D=200, with sideways P/D scaling of 0.75 and Goal Current=350. The release limits commanded joint velocity to 1.5 rad/s."
+  ],
+  "files": [
+    {
+      "path": "CMakeLists.txt",
+      "upstream_sha256": "e649a2d0ec86d2889e2917e8de76cba62334dbcbe6335a56dca0e5b744698553",
+      "local_sha256": "ce019fa53ee5322fd10200beb29a0ff13aa6df77214f0b1ee618ff4add285939",
+      "modified": true
+    },
+    {
+      "path": "package.xml",
+      "upstream_sha256": "b5678c6713fa8005884c2e330d44b55e8e33271ef3d19df15991567ab873b048",
+      "local_sha256": "f9b905c17a64fad141ec5b22c07698797ac0f3fb8cfc2e03091ab9c3017d047a",
+      "modified": true
+    },
+    {
+      "path": "scripts/leap_hand_utils/__init__.py",
+      "upstream_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "local_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "modified": false
+    },
+    {
+      "path": "scripts/leap_hand_utils/dynamixel_client.py",
+      "upstream_sha256": "4594aa7a25762735b83dad14d8e4dfa76dba0c7a6c3b4a75149597df3f0da123",
+      "local_sha256": "496118696b958f171a7431aabd042ac65a3e9f2ea53db47440cbecd008600d14",
+      "modified": true
+    },
+    {
+      "path": "scripts/leap_hand_utils/leap_hand_utils.py",
+      "upstream_sha256": "4af67f61e840d54d86cc37736874db47009d6c6271e2a3c5f7303ca2d93ef6ca",
+      "local_sha256": "119a66d9e27252acfcac282cada4fa3a678f1a2960d1d185ed6741a066644477",
+      "modified": true
+    },
+    {
+      "path": "scripts/leaphand_node.py",
+      "upstream_sha256": "cd67741d371f45ea21f535e912fd782608aa75328f136ad63fd8f9b83f58e8b9",
+      "local_sha256": "91ea0d3c575bedf7d09782a47bcfaf285198770f17f4886e029a3ed6b34d95ae",
+      "modified": true
+    },
+    {
+      "path": "srv/LeapEffort.srv",
+      "upstream_sha256": "f737530bd071dc658b4a00882a4a19f471cb2eb3b30677121eedc36fe2046414",
+      "local_sha256": "f737530bd071dc658b4a00882a4a19f471cb2eb3b30677121eedc36fe2046414",
+      "modified": false
+    },
+    {
+      "path": "srv/LeapPosVelEff.srv",
+      "upstream_sha256": "0a27e9469750e6b8f460161f3b3fcd4f4c8a275ccc5c065ef84c83920077c38b",
+      "local_sha256": "0a27e9469750e6b8f460161f3b3fcd4f4c8a275ccc5c065ef84c83920077c38b",
+      "modified": false
+    },
+    {
+      "path": "srv/LeapPosition.srv",
+      "upstream_sha256": "0a22b05b2a97eb653f6df6ceeddc47d15958c6dd1748e452a9b8189e6fc9f172",
+      "local_sha256": "0a22b05b2a97eb653f6df6ceeddc47d15958c6dd1748e452a9b8189e6fc9f172",
+      "modified": false
+    },
+    {
+      "path": "srv/LeapVelocity.srv",
+      "upstream_sha256": "e0b3efb36b93a0f16f247403692a80aeed3d96fe0f06a46592f930ca0876dafa",
+      "local_sha256": "e0b3efb36b93a0f16f247403692a80aeed3d96fe0f06a46592f930ca0876dafa",
+      "modified": false
+    },
+    {
+      "path": "LICENSE",
+      "upstream_sha256": "b9937f749bea8689e83766f7a732c23e63730d3a4483ef827a6c6603c4a023be",
+      "local_sha256": "b9937f749bea8689e83766f7a732c23e63730d3a4483ef827a6c6603c4a023be",
+      "modified": false
+    }
+  ],
+  "copyright": "Copyright (c) 2023 Kenny Shaw, Deepak Pathak",
+  "added_files": [
+    {
+      "path": "config/leaphand_node.yaml",
+      "local_sha256": "0be6957f5d798ec83f7ab2345dda718a51d5fff9b71653bf7977ca951ab80bd8",
+      "purpose": "Driver gains, homing parameters and command limits for the release launch"
+    }
+  ]
+}

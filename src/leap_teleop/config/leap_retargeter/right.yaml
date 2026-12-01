@@ -1,0 +1,42 @@
+# Retargeting parameters for the right LEAP Hand v1.
+retargeting:
+  rate_hz: 30.0
+ik:
+  max_iterations: 12
+  max_solve_time_ms: 20.0
+  max_step_rad: 0.4
+  low_pass_alpha: 0.35
+  position_weight: 1.0
+  # Follow proximal phalanx direction, including genuine sideways movement.
+  proximal_direction_weight: 20.0
+  middle_direction_weight: 4.0
+  direction_weight: 4.0
+  # Let the robot thumb reach its tip target without forcing all human bone angles.
+  thumb_direction_weight: 0.3
+  # Preserve the established right-hand direction objective in every pose.
+  thumb_free_direction_scale: 1.0
+  # Thumb metacarpal sweep from the open pose; distal curl does not steer it.
+  # 1 = equal palm-plane angular travel of the CMC-to-MCP segment.
+  # Modest sweep amplification; no artificial lift or fixed finger-side targets.
+  thumb_sweep_gain: 1.15
+  thumb_sweep_lift_rad: 0.0
+  # Same mapping implementation; retain the established right-hand tuning.
+  thumb_palm_width_blend: 0.0
+  thumb_reference_x_sign: 1.0
+  # Amplify positive index/middle/ring bend before the bounded geometry solve.
+  # 1 = measured bend from the open reference; 1.15 requests 15% more curl.
+  finger_curl_gain: 1.15
+  pinch_weight: 10.0
+  ring_pinch_multiplier: 2.0
+  pad_opposition_weight: 5.0
+  temporal_weight: 0.02
+  posture_weight: 0.002
+  collision_weight: 20.0
+  position_tolerance_m: 0.025
+  pinch_tolerance_m: 0.01
+  collision_tolerance_m: 0.002
+  collision_margin_m: 0.0003
+  # Separate palm clearance; fingertip pinch spacing is unchanged.
+  palm_clearance_m: 0.001
+  pinch_close_m: 0.02
+  pinch_far_m: 0.05

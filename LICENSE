@@ -1,0 +1,88 @@
+MIT License
+
+Copyright (c) 2026 leap-hand
+Copyright (c) 2026 RDM contributors
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+Bundled components and source attribution
+
+The MIT terms above cover project-owned code. Bundled components retain the
+licenses in their respective directories.
+
+src/leap_hand
+  Source: https://github.com/leap-hand/LEAP_Hand_API
+  Revision: b0d00c881d0119077b2cab771a6de44f5aaec904, ros2_module
+  License: CC BY-NC 4.0, retained in src/leap_hand/LICENSE.
+  Copyright (c) 2023 Kenny Shaw, Deepak Pathak.
+  Local changes and copied-file hashes are recorded in PROVENANCE.json.
+
+src/rkk_hand_bridge and src/rkk_hand_msgs
+  Source: https://github.com/Rokoko/rokoko-ros2-bridge
+  Revision: 66064c36f11bb2cc9714f2d9befa724d781ca442, ros2_ws/src
+  License: Apache-2.0, retained in each package's LICENSE.
+  Local changes and copied-file hashes are recorded in PROVENANCE.json.
+  Install the licensed Rokoko Device SDK separately.
+
+src/leap_retargeting/retarget.py coordinate conventions
+  Source: https://github.com/dexsuite/dex-retargeting, version 0.5.0.
+  Copyright (c) 2023 Yuzhe Qin, MIT License.
+  The full upstream MIT notice is reproduced below.
+
+src/leap_retargeting/urdf
+  Source: https://github.com/leap-hand/LEAP_Hand_Sim
+  Revision: 150bc3d4b61fd6619193ba5a8ef209f3609ced89.
+  Right model and meshes: assets/leap_hand.
+  Left model and meshes: assets/leap_left_urdf.zip.
+  Copyright 2023 Ananye Agarwal, MIT License.
+  License retained in src/leap_retargeting/urdf/LEAP_HAND_SIM_LICENSE.txt.
+  The solver's base and tip frames are retained from the previous model
+  derived from https://github.com/dexsuite/dex-urdf at revision
+  f5e7132f22108164577fea4c25ef99b5cc0e1900. Its license is retained in
+  src/leap_retargeting/urdf/DEX_URDF_LICENSE.txt.
+  Local changes and file hashes are recorded in PROVENANCE.json.
+
+src/leap_retargeting/mujoco/leap_hand
+  Source: https://github.com/google-deepmind/mujoco_menagerie
+  Revision: da76818e269b82289eba39808e2fb91d679d6994.
+  License retained in src/leap_retargeting/mujoco/leap_hand/LICENSE.
+
+MIT notice for dex-retargeting coordinate conventions
+
+The MIT License (MIT)
+
+Copyright (c) 2023 Yuzhe Qin
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.

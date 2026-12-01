@@ -1,0 +1,128 @@
+{
+  "repository": "https://github.com/leap-hand/LEAP_Hand_Sim",
+  "revision": "150bc3d4b61fd6619193ba5a8ef209f3609ced89",
+  "license": "MIT",
+  "copyright": "Copyright 2023 Ananye Agarwal",
+  "local_changes": [
+    "Both models use their side-specific official LEAP Hand Sim geometry, axes and full-precision joint origins. Relative mesh paths use meshes/ for right and byte-identical shared STLs, and meshes/left/ for left-specific STLs. A left_archive_member identifies the source within sources.left.upstream_path. Shared mesh hashes apply to both sources.",
+    "The right upstream link pip_4 retains its existing local name thumb_temp_base.",
+    "The left archive numbers the thumb CMC joint 13 and axial joint 12. They are renamed to canonical local motor IDs 12 (CMC) and 13 (axial). Position limits follow the existing contracts by motor ID: [-2.094, 0.349] and [-2.443, 0.470], respectively. Axes, origins, and parent-child links retain the official definitions.",
+    "Each side retains its own pre-migration base link, base_joint, and four solver tip frames."
+  ],
+  "files": [
+    {
+      "path": "leap_v1_right.urdf",
+      "upstream_path": "assets/leap_hand/robot.urdf",
+      "upstream_sha256": "b3f29881e1c013f8b4eda85e9afecc6b2f4b89b5b49b643183ef6031422ed7f4",
+      "local_sha256": "3fc2a5d818b04eaaa66692f1d062ed41a4ec6630db4524dbc0bdc36e1febecd6",
+      "modified": true
+    },
+    {
+      "path": "leap_v1_left.urdf",
+      "left_archive_member": "robot.urdf",
+      "upstream_sha256": "745a8360fe1038339e3324f55ef64ded89aab4de8883538bf7ed41bd45757412",
+      "local_sha256": "6398240c1b4db73beb2c2c9d07dbf30d1bcfd31df3a1d3e760cf3114d5340881",
+      "modified": true
+    },
+    {
+      "path": "LEAP_HAND_SIM_LICENSE.txt",
+      "upstream_path": "LICENSE.txt",
+      "upstream_sha256": "5a91c3d709c2ee3a71f166b46e3208cebd83c0c7a870746c729b31a01f156984",
+      "local_sha256": "5a91c3d709c2ee3a71f166b46e3208cebd83c0c7a870746c729b31a01f156984",
+      "modified": false
+    },
+    {
+      "path": "meshes/dip.stl",
+      "upstream_path": "assets/leap_hand/dip.stl",
+      "upstream_sha256": "9222f0ee1fa0077c70a219f7952df6f4208b003ad06a608e006cd0d8057d4b1c",
+      "local_sha256": "9222f0ee1fa0077c70a219f7952df6f4208b003ad06a608e006cd0d8057d4b1c",
+      "modified": false,
+      "left_archive_member": "dip.stl"
+    },
+    {
+      "path": "meshes/fingertip.stl",
+      "upstream_path": "assets/leap_hand/fingertip.stl",
+      "upstream_sha256": "e149e01e395b58950332dc2e2bda4b51b5557328a73c80b990d184c2e84dcc53",
+      "local_sha256": "e149e01e395b58950332dc2e2bda4b51b5557328a73c80b990d184c2e84dcc53",
+      "modified": false,
+      "left_archive_member": "fingertip.stl"
+    },
+    {
+      "path": "meshes/mcp_joint.stl",
+      "upstream_path": "assets/leap_hand/mcp_joint.stl",
+      "upstream_sha256": "56af82c57b469d491f544d6de12e2696b4284b50e89ca271502aaa0631f04b59",
+      "local_sha256": "56af82c57b469d491f544d6de12e2696b4284b50e89ca271502aaa0631f04b59",
+      "modified": false,
+      "left_archive_member": "mcp_joint.stl"
+    },
+    {
+      "path": "meshes/palm_lower.stl",
+      "upstream_path": "assets/leap_hand/palm_lower.stl",
+      "upstream_sha256": "eae47756f1a1978b255a36c0b75c24c0af886d10026c2950a2b0acef66f09c8c",
+      "local_sha256": "eae47756f1a1978b255a36c0b75c24c0af886d10026c2950a2b0acef66f09c8c",
+      "modified": false
+    },
+    {
+      "path": "meshes/pip.stl",
+      "upstream_path": "assets/leap_hand/pip.stl",
+      "upstream_sha256": "b778405c95127023c8b110e6e2f5a181ad8a46dadc2ac98d3f038debae52ef33",
+      "local_sha256": "b778405c95127023c8b110e6e2f5a181ad8a46dadc2ac98d3f038debae52ef33",
+      "modified": false,
+      "left_archive_member": "pip.stl"
+    },
+    {
+      "path": "meshes/thumb_dip.stl",
+      "upstream_path": "assets/leap_hand/thumb_dip.stl",
+      "upstream_sha256": "7261cf99cd44ae42360dc72a417c2526a73ec8ff4c446858042d6d0675b4f2bf",
+      "local_sha256": "7261cf99cd44ae42360dc72a417c2526a73ec8ff4c446858042d6d0675b4f2bf",
+      "modified": false,
+      "left_archive_member": "thumb_dip.stl"
+    },
+    {
+      "path": "meshes/thumb_fingertip.stl",
+      "upstream_path": "assets/leap_hand/thumb_fingertip.stl",
+      "upstream_sha256": "b43c5a13cf67a25da5ea64afafdcae2179b53971f940375c94656919d717dfb0",
+      "local_sha256": "b43c5a13cf67a25da5ea64afafdcae2179b53971f940375c94656919d717dfb0",
+      "modified": false,
+      "left_archive_member": "thumb_fingertip.stl"
+    },
+    {
+      "path": "meshes/thumb_pip.stl",
+      "upstream_path": "assets/leap_hand/thumb_pip.stl",
+      "upstream_sha256": "40532d5d555e150748f8563fb378ab3d0839b9221eb5ef108e86fde01a98dfe0",
+      "local_sha256": "40532d5d555e150748f8563fb378ab3d0839b9221eb5ef108e86fde01a98dfe0",
+      "modified": false,
+      "left_archive_member": "thumb_pip.stl"
+    },
+    {
+      "path": "meshes/left/palm_lower_left.stl",
+      "left_archive_member": "palm_lower_left.stl",
+      "upstream_sha256": "2add77176d2bdcf62421c51a38886e36dac46efdb8d9dcbff29610df73407fca",
+      "local_sha256": "2add77176d2bdcf62421c51a38886e36dac46efdb8d9dcbff29610df73407fca",
+      "modified": false
+    },
+    {
+      "path": "meshes/left/thumb_left_temp_base.stl",
+      "left_archive_member": "thumb_left_temp_base.stl",
+      "upstream_sha256": "2b905075394e4fd4e3c862fdfb4d0786c6145629862ce9f20652525042b8f1a8",
+      "local_sha256": "2b905075394e4fd4e3c862fdfb4d0786c6145629862ce9f20652525042b8f1a8",
+      "modified": false
+    }
+  ],
+  "retained_frame_attribution": {
+    "repository": "https://github.com/dexsuite/dex-urdf",
+    "revision": "f5e7132f22108164577fea4c25ef99b5cc0e1900",
+    "license_file": "DEX_URDF_LICENSE.txt",
+    "license_sha256": "fad9015ea2b25dcc14d7188c01de23aadf1180e49e7afae4beb566e21a39afbd",
+    "local_baseline_revision": "6873fd1e9082eed010a2b2a6e3dacbdfed9e2b73"
+  },
+  "sources": {
+    "right": {
+      "source_directory": "assets/leap_hand"
+    },
+    "left": {
+      "upstream_path": "assets/leap_left_urdf.zip",
+      "upstream_sha256": "57729de555d8ab5d3940dfdeef4ae822a442868da97f311df83f622fc28a9114"
+    }
+  }
+}

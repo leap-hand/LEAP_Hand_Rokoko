@@ -1,0 +1,99 @@
+{
+  "repository": "https://github.com/Rokoko/rokoko-ros2-bridge",
+  "revision": "66064c36f11bb2cc9714f2d9befa724d781ca442",
+  "source_directory": "ros2_ws/src/rkk_hand_bridge",
+  "license": "Apache-2.0",
+  "copied_on": "2026-09-26",
+  "local_changes": [
+    "Runtime ROS package copied without upstream tests, documentation, or repository scaffolding.",
+    "Removed test dependencies and packaging metadata; installed source provenance and upstream license alongside the ROS package.",
+    "Marked the modified build and packaging files with local-change notices.",
+    "Use the resolvable python3-setuptools build-tool dependency for ament_python packaging."
+  ],
+  "files": [
+    {
+      "path": "LICENSE",
+      "upstream_sha256": "2aa1443dae3f73caffabb46eb76742a5c16c59ddbb9d6faa4bf1e772c99d1e2c",
+      "local_sha256": "2aa1443dae3f73caffabb46eb76742a5c16c59ddbb9d6faa4bf1e772c99d1e2c",
+      "modified": false
+    },
+    {
+      "path": "launch/hand_bridge.launch.py",
+      "upstream_sha256": "fadb1f3275216197d9cee2352c1be26600e51279813fbdbf190b93a79de071c9",
+      "local_sha256": "fadb1f3275216197d9cee2352c1be26600e51279813fbdbf190b93a79de071c9",
+      "modified": false
+    },
+    {
+      "path": "package.xml",
+      "upstream_sha256": "c6578b54967b84238633eaf1a434c83c9b3706e595224c7ebb94447946725b03",
+      "local_sha256": "6fd41e010f09d4ec484b66b64e0215a50ffa7303cbf4a361fbfb5c3edb1dc812",
+      "modified": true
+    },
+    {
+      "path": "resource/rkk_hand_bridge",
+      "upstream_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "local_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "modified": false
+    },
+    {
+      "path": "rkk_hand_bridge/__init__.py",
+      "upstream_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "local_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "modified": false
+    },
+    {
+      "path": "rkk_hand_bridge/bridge_node.py",
+      "upstream_sha256": "0b0b221bd68d70988b89001d27f4b7ef37550f09de8e0f9524f9db07ace7173c",
+      "local_sha256": "0b0b221bd68d70988b89001d27f4b7ef37550f09de8e0f9524f9db07ace7173c",
+      "modified": false
+    },
+    {
+      "path": "rkk_hand_bridge/constants.py",
+      "upstream_sha256": "667f5c9f894366b05ca17dd1f80b7fe2d25eba7df794783e6c4de479f836e188",
+      "local_sha256": "667f5c9f894366b05ca17dd1f80b7fe2d25eba7df794783e6c4de479f836e188",
+      "modified": false
+    },
+    {
+      "path": "rkk_hand_bridge/frame_convert.py",
+      "upstream_sha256": "6b18aa62470d6cc442f37e930ff7dfd18b6e35971c23b17f69cf3a4aa8b49286",
+      "local_sha256": "6b18aa62470d6cc442f37e930ff7dfd18b6e35971c23b17f69cf3a4aa8b49286",
+      "modified": false
+    },
+    {
+      "path": "rkk_hand_bridge/hand_markers.py",
+      "upstream_sha256": "00290516af1d39119cdb74c284354215273e1c5dba9904bbad671c0c28d7fb6e",
+      "local_sha256": "00290516af1d39119cdb74c284354215273e1c5dba9904bbad671c0c28d7fb6e",
+      "modified": false
+    },
+    {
+      "path": "rkk_hand_bridge/hand_stream.py",
+      "upstream_sha256": "bf4b900703635c9e07d9b745b633395231513a72d46bdc6d53eb4309ab650eb7",
+      "local_sha256": "bf4b900703635c9e07d9b745b633395231513a72d46bdc6d53eb4309ab650eb7",
+      "modified": false
+    },
+    {
+      "path": "rkk_hand_bridge/rgmp.py",
+      "upstream_sha256": "5eee425a8dc8f2034511dd23ce5910cffc701e9677a730922e29b2bb1448686d",
+      "local_sha256": "5eee425a8dc8f2034511dd23ce5910cffc701e9677a730922e29b2bb1448686d",
+      "modified": false
+    },
+    {
+      "path": "rkk_hand_bridge/timestamps.py",
+      "upstream_sha256": "f02359a532852e67ea81da626a407bf687e59798dce07e9bfaec45709a166095",
+      "local_sha256": "f02359a532852e67ea81da626a407bf687e59798dce07e9bfaec45709a166095",
+      "modified": false
+    },
+    {
+      "path": "setup.cfg",
+      "upstream_sha256": "b5d32871ac48f8cb6941fe938ead200eabbcca1a957d7690f4e0bb0405f1cf9c",
+      "local_sha256": "b5821d7df9702f8b6cea287a1aa70f6174f2b50eff4b69add62ec71fed5145e7",
+      "modified": true
+    },
+    {
+      "path": "setup.py",
+      "upstream_sha256": "54d688273b4a8143da6ba7c7aa289b78fc5cebabe600c08a4d43972f5edaa769",
+      "local_sha256": "58e459a1fa11f63b387b5bc4df759af8c751cfb39a979ce14bd998c1801d04b1",
+      "modified": true
+    }
+  ]
+}

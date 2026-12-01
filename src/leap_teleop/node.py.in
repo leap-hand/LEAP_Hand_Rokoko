@@ -1,0 +1,9 @@
+#!@LEAP_PYTHON_EXECUTABLE@
+"""ROS executable for the existing @LEAP_NODE_MODE@ runtime."""
+
+import sys
+
+from leap_retargeting.ros2.__main__ import main
+
+if __name__ == "__main__":
+    raise SystemExit(main(["@LEAP_NODE_MODE@", *sys.argv[1:]]))

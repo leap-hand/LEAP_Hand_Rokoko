@@ -1,0 +1,16 @@
+/**:
+  ros__parameters:
+    # BiDex MANUS_LEAP_example.py gains; sideways P/D remain scaled by 0.75.
+    kP: 600.0
+    kI: 0.0
+    kD: 200.0
+    curr_lim: 350.0
+    command_timeout: 0.25
+    control_hz: 30.0
+    control_timeout: 0.25
+    # Coordinate start/stop through the operator controller.
+    operator_control: true
+    max_velocity: 1.5
+    home_velocity: 0.5
+    home_tolerance: 0.05
+    home_timeout: 15.0
